@@ -1,0 +1,3 @@
+ I know devops tools like terraform, ansible and a littile more about jenkins. 
+
+ Need to practice on these tools.
